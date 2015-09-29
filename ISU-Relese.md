@@ -10,9 +10,14 @@
 
 `bower cache clean`
 
-Create a directory "alpaca-isu-<alpaca-version>.<isu-version>".
+Create a directory "dist" in the root of the project.
 
 Copy the "lib" and "build/alpaca" directories to it.
 
-Zip the created directory and upload it to the GitHub as a release.
+`git add dist -f`
 
+`git commit -m "alpaca release build isu-<alpaca-version>.<isu-version>"`  eg: isu-1.5.14.1
+
+`git tag isu-<alpaca-version>.<isu-version>`
+
+`git push origin isu-<alpaca-version>.<isu-version>`
