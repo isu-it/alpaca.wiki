@@ -1,3 +1,23 @@
-This wiki is intended for storage of development notes for anyone who is working on Alpaca Web Forms.
+`git clone https://github.com/isu-it/alpaca.git alpaca-isu`
 
-If you'd like to download Alpaca or learn more about Alpaca Web Forms, please visit http://www.alpacajs.org.
+`cd alpaca-isu`
+
+`npm install gulp -g`
+
+`npm install bower -g`
+
+`npm install  //ignore errors`
+
+`bower cache clean`
+
+Create a directory "dist" in the root of the project.
+
+Copy the "lib" and "build/alpaca" directories to it.
+
+`git add dist -f`
+
+`git commit -m "alpaca release build isu-<alpaca-version>.<isu-version>"`  eg: isu-1.5.14.1
+
+`git tag isu-<alpaca-version>.<isu-version>`
+
+`git push origin isu-<alpaca-version>.<isu-version>`
