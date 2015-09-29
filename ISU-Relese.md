@@ -1,23 +1,25 @@
-`git clone https://github.com/isu-it/alpaca.git alpaca-isu`
+User the following step to create a patched release.  Make sure to follow the version numbering schema, specifically that the version starts with "isu-".
 
-`cd alpaca-isu`
+* `git clone https://github.com/isu-it/alpaca.git alpaca-isu`
 
-`npm install gulp -g`
+* `cd alpaca-isu`
 
-`npm install bower -g`
+* `npm install gulp -g`
 
-`npm install  //ignore errors`
+* `npm install bower -g`
 
-`bower cache clean`
+* `npm install  //ignore errors`
 
-Create a directory "dist" in the root of the project.
+* `bower cache clean`
 
-Copy the "lib" and "build/alpaca" directories to it.
+* Create a directory "dist" in the root of the project.
 
-`git add dist -f`
+* Copy the "lib" and "build/alpaca" directories to it.
 
-`git commit -m "alpaca release build isu-<alpaca-version>.<isu-version>"`  eg: isu-1.5.14.1
+* `git add dist -f`
 
-`git tag isu-<alpaca-version>.<isu-version>`
+* `git commit -m "alpaca release build isu-<alpaca-version>.<isu-version>"`  eg: isu-1.5.14.1
 
-`git push origin isu-<alpaca-version>.<isu-version>`
+* `git tag isu-<alpaca-version>.<isu-version>`
+
+* `git push origin isu-<alpaca-version>.<isu-version>`
