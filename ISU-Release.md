@@ -8,9 +8,11 @@ User the following step to create a patched release.  Make sure to follow the ve
 
 * `npm install bower -g`
 
-* `npm install  //ignore errors`
+* `npm install`  //ignore errors
 
-* `bower cache clean`
+* `bower cache clean` // may not be needed
+
+* `npm start`
 
 * Create a directory "dist" in the root of the project.
 
